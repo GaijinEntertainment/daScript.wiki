@@ -48,9 +48,8 @@ def updateParticles(objects:array<NObject>)
 
 def initParticles(objects:array<NObject>)
     resize(objects, 50000)
-    let index = 0
-    for obj in objects
-        let oi = float(index++)
+    for obj, index in objects, range(0,length(objects))
+        let oi = float(index)
         obj.position=float3(oi+0.1,oi+0.2,oi+0.3)
         obj.velocity=float3(1.0,2.0,3.0)
 
