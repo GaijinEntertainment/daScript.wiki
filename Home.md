@@ -21,7 +21,7 @@ It's philsophy is build around modified Zen of Python.
 * _Flat is better than nested._
 
 Typical Fibonacci sample:
-` def fibR(n)
+ def fibR(n)
      if (n < 2)
          return n
      else
