@@ -70,6 +70,7 @@ It's (not)full list of features includes:
 * string-builder
 * native (c++ friendly) interop
 * generics
+* semantic indenting
 * ECS-friendly interop
 * etc, etc
   
