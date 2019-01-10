@@ -58,6 +58,7 @@ def initParticles(objects:array<NObject>)
 def test()
     let objects:array<NObject>
     initParticles(objects)
+    print("created {length(objects)} particles")
     updateParticles(objects,100)
 ```
 
