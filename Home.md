@@ -38,27 +38,28 @@ Typical Fibonacci sample:
      return cur
 ```
 More complicated particles kinematics:
-> struct NObject
->     position, velocity : float3
+```
+struct NObject
+     position, velocity : float3
 
-> def updateParticles(objects:array<NObject>)
->     for obj in objects
->         obj.position += obj.velocity
+def updateParticles(objects:array<NObject>)
+    for obj in objects
+        obj.position += obj.velocity
 
-> def initParticles(objects:array<NObject>)
->     resize(objects, 50000)
->     let index = 0
->     for obj in objects
->         let oi = float(index++)
-> 		let ii = oi*2.0
->         obj.position=float3(oi+0.1,oi+0.2,oi+0.3)
->         obj.velocity=float3(1.0,2.0,3.0)
->     assert(index==length(objects))
+def initParticles(objects:array<NObject>)
+    resize(objects, 50000)
+    let index = 0
+    for obj in objects
+        let oi = float(index++)
+		let ii = oi*2.0
+        obj.position=float3(oi+0.1,oi+0.2,oi+0.3)
+        obj.velocity=float3(1.0,2.0,3.0)
 
-> def test()
->     let objects:array<NObject>
->     initParticles(objects)
->     updateParticles(objects,100)
+def test()
+    let objects:array<NObject>
+    initParticles(objects)
+    updateParticles(objects,100)
+```
 
 It's (not)full list of features includes:
 * strong typing
