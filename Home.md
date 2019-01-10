@@ -9,7 +9,7 @@ daScript is high-performance strong statically typed scripting language, with
 In a real world scenario, it's 10+ times faster than lua-jit without JIT (and even faster than liajit with JIT).
 It also allows Ahead-of-Time compilation, which is not only possible on all platforms (unlike JIT), but also always faster/not-slower (JIT is known to sometimes slow down scripts).
 
-https://docs.google.com/spreadsheets/d/1y1G4exD4J9o3kPYw6Y-eaVoffbJ5h_mWVG121wp2k9s/htmlview
+[Table with performance comparisons](https://docs.google.com/spreadsheets/d/1y1G4exD4J9o3kPYw6Y-eaVoffbJ5h_mWVG121wp2k9s/htmlview)
 
 It's philsophy is build around modified Zen of Python.
 * _Performance counts._
@@ -23,19 +23,19 @@ It's philsophy is build around modified Zen of Python.
 Typical Fibonacci sample:
 ` def fibR(n)
      if (n < 2)
-         return n`
-`     else`
-`         return fibR(n - 1) + fibR(n - 2)`
+         return n
+     else
+         return fibR(n - 1) + fibR(n - 2)
 
-` def fibI(n)`
-`     let last = 0`
-`     let cur = 1`
-`     for i in range(0, n-1)`
-`         let tmp = cur`
-`         cur += last`
-`         last = tmp`
-`     return cur`
-
+ def fibI(n)
+     let last = 0
+     let cur = 1
+     for i in range(0, n-1)
+         let tmp = cur
+         cur += last
+         last = tmp
+     return cur
+`
 More complicated particles kinematics:
 > struct NObject
 >     position, velocity : float3
