@@ -2,4 +2,4 @@ daScript
 
 Topics
 
-[options] keyword
+[[options]] keyword
