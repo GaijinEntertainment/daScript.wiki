@@ -6,33 +6,32 @@ options log=true, optimize=false
 **optimize=true**  
 enables or disables all optimization passes
 
-**log=false**
+**log=false**  
 outputs final program code
 
-**logGenertics=false**
+**logGenertics=false**  
 outputs generics, as opposed to instanced functions only
 
-**logStack=false**
+**logStack=false**  
 outputs stack allocation for each function
 
-**logOptimizationPasses=false**
+**logOptimizationPasses=false**  
 outputs program code for each intermediate optimization pass
 
-**logInferPasses=false**
+**logInferPasses=false**  
 outputs program code for each intermediate type inference pass
 
-**printRef=false**
+**printRef=false**  
 when logging, outputs expression dereferencing information
 
-**printVarAccess=false**
+**printVarAccess=false**  
 when logging, outputs variable initialize, read, or write access markers
 
-**plot=false**
+**plot=false**  
 outputs .dot file corresponding to programs' flow chart
 
-**plotReadWrite=false**
+**plotReadWrite=false**  
 plot output will contain additional data dependency arrows
-
 
 
 
