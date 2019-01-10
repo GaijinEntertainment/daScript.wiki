@@ -51,7 +51,6 @@ def initParticles(objects:array<NObject>)
     let index = 0
     for obj in objects
         let oi = float(index++)
-		let ii = oi*2.0
         obj.position=float3(oi+0.1,oi+0.2,oi+0.3)
         obj.velocity=float3(1.0,2.0,3.0)
 
