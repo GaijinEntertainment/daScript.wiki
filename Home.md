@@ -12,29 +12,29 @@ It also allows Ahead-of-Time compilation, which is not only possible on all plat
 https://docs.google.com/spreadsheets/d/1y1G4exD4J9o3kPYw6Y-eaVoffbJ5h_mWVG121wp2k9s/htmlview
 
 It's philsophy is build around modified Zen of Python.
-* Performance counts.
-* But not at the cost of safety.
-* Readability counts.
-* Explicit is better than implicit.
-* Simple is better than complex.
-* Complex is better than complicated.
-* Flat is better than nested.
+* _Performance counts._
+* _But not at the cost of safety._
+* _Readability counts._
+* _Explicit is better than implicit._
+* _Simple is better than complex._
+* _Complex is better than complicated._
+* _Flat is better than nested._
 
 Typical Fibonacci sample:
-> def fibR(n)
->     if (n < 2)
->         return n
->     else
->         return fibR(n - 1) + fibR(n - 2)
+` def fibR(n)`
+`     if (n < 2)`
+`         return n`
+`     else`
+`         return fibR(n - 1) + fibR(n - 2)`
 
-> def fibI(n)
->     let last = 0
->     let cur = 1
->     for i in range(0, n-1)
->         let tmp = cur
->         cur += last
->         last = tmp
->     return cur
+` def fibI(n)`
+`     let last = 0`
+`     let cur = 1`
+`     for i in range(0, n-1)`
+`         let tmp = cur`
+`         cur += last`
+`         last = tmp`
+`     return cur`
 
 More complicated particles kinematics:
 > struct NObject
