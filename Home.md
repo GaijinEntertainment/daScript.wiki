@@ -72,5 +72,5 @@ It's (not)full list of features includes:
 * etc, etc
   
 
-[[options]] keyword
-[[on vector constructors]] and how to initialize them
+[[options]] keyword   
+[[on vector constructors]] and how to initialize them   
