@@ -2,11 +2,11 @@
 daScript is high-performance strong statically typed scripting language, with
 *   no garbage collection,
 *   "pure" stateless (it's state survives only one script run)
-*   "native" machine types (no nan-tagging or anything)
-*   explicit structs
-*   cheap "inter-op"
+*   "native" machine types (no NaN-tagging or anything. int is int, float4 is native float4)
+*   explicit (nested) structs.
+*   cheap "inter-op" with native code
 
-In a real world scenario, it's 10+ times faster than lua-jit without JIT (and even faster than liajit with JIT).
+In a real world scenarios, it's 10+ times faster than lua-jit without JIT (and can be even faster than luajit with JIT).
 It also allows Ahead-of-Time compilation, which is not only possible on all platforms (unlike JIT), but also always faster/not-slower (JIT is known to sometimes slow down scripts).
 
 [Table with performance comparisons](https://docs.google.com/spreadsheets/d/1y1G4exD4J9o3kPYw6Y-eaVoffbJ5h_mWVG121wp2k9s/htmlview)
