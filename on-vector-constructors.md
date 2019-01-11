@@ -9,7 +9,7 @@ all vector constructors expect all arguments to be of the same type
 * float3(1,2,3.0) - error, last field is not integer
 
 all vector constructors will accept all numeric types
-* range(1.2,2.3) will perform normal type conversion
+* range(1.2,2.3) will perform normal type conversion, and will end up being range(1,2)
 
 Q> how are constructors different from regular functions?   
 A> they are not
