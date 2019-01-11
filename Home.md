@@ -73,3 +73,4 @@ It's (not)full list of features includes:
   
 
 [[options]] keyword
+[[on vector constructors]] and how to initialize them
