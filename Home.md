@@ -49,7 +49,7 @@ def updateParticles(objects:array<NObject>)
 def initParticles(objects:array<NObject>)
     resize(objects, 50000)
     for obj, i in objects, range(0,length(objects))
-        obj.position=float3(i,i+1,i+2)
+        obj.position=float3(i++,i+1,i+2)
         obj.velocity=float3(1.0,2.0,3.0)
 
 def test()
