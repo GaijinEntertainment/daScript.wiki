@@ -15,7 +15,7 @@ outputs generics, as opposed to instanced functions only
 **logStack=false**  
 outputs stack allocation for each function
 
-**logMem=false**
+**logMem=false**   
 outputs memory usage per heap (code, debugInfo, regular heap)
 
 **logOptimizationPasses=false**  
@@ -35,6 +35,5 @@ outputs .dot file corresponding to programs' flow chart
 
 **plotReadWrite=false**  
 plot output will contain additional data dependency arrows
-
 
 
