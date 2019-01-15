@@ -15,6 +15,9 @@ outputs generics, as opposed to instanced functions only
 **logStack=false**  
 outputs stack allocation for each function
 
+**logMem=false**
+outputs memory usage per heap (code, debugInfo, regular heap)
+
 **logOptimizationPasses=false**  
 outputs program code for each intermediate optimization pass
 
