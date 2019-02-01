@@ -14,7 +14,7 @@ It also allows Ahead-of-Time compilation, which is not only possible on all plat
 It's philsophy is build around modified Zen of Python.
 * _Performance counts._
 * _But not at the cost of safety._
-* _Unless is explicitly unsafe to be performance._
+* _Unless is explicitly unsafe to be performant._
 * _Readability counts._
 * _Explicit is better than implicit._
 * _Simple is better than complex._
