@@ -6,6 +6,9 @@ options log=true, optimize=false
 **optimize=true**  
 enables or disables all optimization passes
 
+**disableRun=true**  
+disables aggressive user function folding
+
 **log=false**  
 outputs final program code
 
@@ -38,5 +41,4 @@ plot output will contain additional data dependency arrows
 
 **indenting=0,2,4,8**  
 sets semantic indenting value for specific file. 0 means default, which can be project-specific, but by default is 4
-
 
