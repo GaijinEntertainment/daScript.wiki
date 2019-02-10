@@ -12,6 +12,8 @@ disables aggressive user function folding
 **log=false**  
 outputs final program code
 
+**heap=size**  
+specifies initial size for the small-allocations buddy pool
 **logGenertics=false**  
 outputs generics, as opposed to instanced functions only
 
