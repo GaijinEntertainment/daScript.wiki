@@ -12,6 +12,9 @@ disables aggressive user function folding
 **log=false**  
 outputs final program code
 
+**logCompileTime=false**  
+log how long it took to compile
+
 **heap=size**  
 specifies initial size for the small-allocations buddy pool
 
@@ -44,4 +47,3 @@ plot output will contain additional data dependency arrows
 
 **indenting=0,2,4,8**  
 sets semantic indenting value for specific file. 0 means default, which can be project-specific, but by default is 4
-
