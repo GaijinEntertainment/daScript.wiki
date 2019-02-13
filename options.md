@@ -15,6 +15,9 @@ outputs final program code
 **logCompileTime=false**  
 log how long it took to compile
 
+**alwaysExportInitializer=false**  
+if specified, [export] annotation will be added to every default initializer
+
 **heap=size**  
 specifies initial size for the small-allocations buddy pool
 
