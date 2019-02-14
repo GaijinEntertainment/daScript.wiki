@@ -21,7 +21,7 @@ if specified, [export] annotation will be added to every default initializer
 **heap=size**  
 specifies initial size for the small-allocations buddy pool
 
-**logGenertics=false**  
+**logGenerics=false**  
 outputs generics, as opposed to instanced functions only
 
 **logStack=false**  
