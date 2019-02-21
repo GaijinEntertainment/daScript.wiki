@@ -36,6 +36,9 @@ outputs program code for each intermediate optimization pass
 **logInferPasses=false**  
 outputs program code for each intermediate type inference pass
 
+**logNodes=false**  
+outputs final program code node disassembler
+
 **printRef=false**  
 when logging, outputs expression dereferencing information
 
