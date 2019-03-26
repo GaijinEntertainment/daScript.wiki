@@ -51,5 +51,8 @@ outputs .dot file corresponding to programs' flow chart
 **plotReadWrite=false**  
 plot output will contain additional data dependency arrows
 
+**removeUnusedSymbols=false**
+(do not) remove not used functions from module
+
 **indenting=0,2,4,8**  
 sets semantic indenting value for specific file. 0 means default, which can be project-specific, but by default is 4
