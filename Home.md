@@ -6,8 +6,8 @@ daScript is high-performance strong statically typed scripting language, with
 *   explicit (nested) structs.
 *   cheap "inter-op" with native code
 
-In a real world scenarios, it's 10+ times faster than lua-jit without JIT (and can be even faster than luajit with JIT).
-It also allows Ahead-of-Time compilation, which is not only possible on all platforms (unlike JIT), but also always faster/not-slower (JIT is known to sometimes slow down scripts).
+In a real world scenarios, it's interpretation is 10+ times faster than lua-jit without JIT (and can be even faster than luajit with JIT).
+It also allows Ahead-of-Time compilation, which is not only possible on all platforms (unlike JIT), but also always faster/not-slower (JIT is known to sometimes slow down scripts). It's already implemented AoT (c++ transpiler) produces more or less similar with c++11 performance.
 
 [Table with performance comparisons](https://docs.google.com/spreadsheets/d/1y1G4exD4J9o3kPYw6Y-eaVoffbJ5h_mWVG121wp2k9s/htmlview)
 
