@@ -57,7 +57,7 @@ plot output will contain additional data dependency arrows
 **indenting=0,2,4,8**  
 sets semantic indenting value for specific file. 0 means default, which can be project-specific, but by default is 4
 
-**rtti=false**
+**rtti=false**   
 when enabled, default values of VarInfo match initialization values
 when enabled, annotation arguments are provided for each field
 when enabled, application MUST keep a copy of a program alive as long as context is alive
