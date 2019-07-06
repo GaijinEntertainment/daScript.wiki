@@ -30,8 +30,8 @@ Typical Fibonacci sample:
          return fibR(n - 1) + fibR(n - 2)
 
  def fibI(n)
-     let last = 0
-     let cur = 1
+     var last = 0
+     var cur = 1
      for i in range(0, n-1)
          let tmp = cur
          cur += last
@@ -43,18 +43,18 @@ More complicated particles kinematics:
 struct NObject
      position, velocity : float3
 
-def updateParticles(objects:array<NObject>)
+def updateParticles(var objects:array<NObject>)
     for obj in objects
         obj.position += obj.velocity
 
-def initParticles(objects:array<NObject>)
+def initParticles(var objects:array<NObject>)
     resize(objects, 50000)
     for obj, i in objects, range(0,length(objects))
         obj.position=float3(i++,i+1,i+2)
         obj.velocity=float3(1.0,2.0,3.0)
 
 def test()
-    let objects:array<NObject>
+    var objects:array<NObject>
     initParticles(objects)
     print("created {length(objects)} particles")
     updateParticles(objects,100)
